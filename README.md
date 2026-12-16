@@ -59,7 +59,6 @@
 <a href="https://github.com/kittinan/spotify-github-profile">
   <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3ozksu6c2vfgb257bw7d4th98&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false"
        width="420"
-       height="140"
        alt="Spotify: what I'm listening to">
 </a>
 
