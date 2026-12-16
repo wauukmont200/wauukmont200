@@ -4,12 +4,12 @@
 
 # Oi! Eu sou wauukmont200 👋
 
-### 💜 Estudante de programação | SEU FOCO
+### ❤️ Estudante de programação | SEU FOCO
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=wauukmont200&show_icons=true&theme=midnight-purple&hide_border=true" height="150" alt="Estatísticas do GitHub">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wauukmont200&layout=compact&theme=midnight-purple&hide_border=true" height="150" alt="Linguagens mais usadas">
+<img src="https://github-readme-stats.vercel.app/api?username=wauukmont200&show_icons=true&theme=radical&hide_border=true" height="150" alt="Estatísticas do GitHub">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wauukmont200&layout=compact&theme=radical&hide_border=true" height="150" alt="Linguagens mais usadas">
 
 <br><br>
 
@@ -19,8 +19,8 @@
 
 <br><br>
 
-### 📫 Onde me encontrar
+### 👤 Meu perfil
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-SEU_PERFIL-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white)](LINK_DO_LINKEDIN)
+[![Meu perfil](https://img.shields.io/badge/Meu%20perfil-GitHub-red?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
 
 </div>
