@@ -4,7 +4,8 @@
 ###  Programming student, studying information systems
 
 [![GitHub](https://img.shields.io/badge/GitHub-wauukmont200-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
-[![Profile](https://img.shields.io/badge/Profile-Vermelho?style=for-the-badge)](https://github.com/wauukmont200)
+[![Profile](https://img.shields.io/badge/Profile-Profile-red?style=for-the-badge)](https://github.com/wauukmont200)
+
 
 
 <br>
