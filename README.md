@@ -41,10 +41,7 @@
 </table>
 
 ### fsociety
-<img src="https://giffiles.alphacoders.com/995/9950.gif"
-     width="900"
-     height="150"
-     alt="GIF">
+
 
 ### Meu perfil
 [![Visitar meu GitHub](https://img.shields.io/badge/Visitar%20meu%20GitHub-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
