@@ -1,7 +1,7 @@
 <div align="center">
 
-# Oi! Eu sou wauukmont200 👋
-### ❤️ Estudante de programação
+#Sou wauukmont200 
+###  Estudante de programação
 
 [![GitHub](https://img.shields.io/badge/GitHub-wauukmont200-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
 [![Perfil](https://img.shields.io/badge/Perfil-vermelho-cb334b?style=for-the-badge)](https://github.com/wauukmont200)
