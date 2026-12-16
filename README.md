@@ -56,7 +56,7 @@
 
 ## fsociety
 
-<img src="https://giffiles.alphacoders.com/995/9950.gif"
+<img src="https://media1.tenor.com/m/C0fpLvh3DngAAAAd/mr-robot.gif"
      width="900"
      height="150"
      alt="fsociety GIF">
