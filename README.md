@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="LINK_DA_SUA_IMAGEM_OU_GIF" width="180" alt="Ilustração de programação">
-
 # Oi! Eu sou wauukmont200 👋
 
-### ❤️ Estudante de programação | SEU FOCO
+### ❤️ Estudante de programação
 
 <br>
 
