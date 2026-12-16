@@ -1,11 +1,11 @@
 <div align="center">
 
-# Hello Friend
+# Hello World 👋
 ### I'm wauukmont200 — a Programming Student
 
 <p>
-   I'm studying Information Systems.<br>
-   I'm currently learning HTML, Python, and C++.
+  🎓 I'm studying Information Systems.<br>
+  🌱 I'm currently learning HTML, Python, and C++.
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-wauukmont200-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
@@ -54,9 +54,13 @@
   </tr>
 </table>
 
+## 🎧 What I'm Listening To
+
+[![Spotify GitHub Profile](https://spotify-github-profile.kittinanx.com/api/view?uid=3ozksu6c2vfgb257bw7d4th98&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false)](https://github.com/kittinan/spotify-github-profile)
+
 ## fsociety
 
-<img src="https://media1.tenor.com/m/C0fpLvh3DngAAAAd/mr-robot.gif"
+<img src="https://giffiles.alphacoders.com/995/9950.gif"
      width="900"
      height="150"
      alt="fsociety GIF">
