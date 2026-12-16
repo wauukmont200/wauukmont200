@@ -6,8 +6,8 @@
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=wauukmont200&show_icons=true&theme=radical&hide_border=true" height="150" alt="Estatísticas do GitHub">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wauukmont200&layout=compact&theme=radical&hide_border=true" height="150" alt="Linguagens mais usadas">
+<img src="https://github-readme-stats.vercel.app/api?username=wauukmont200&show_icons=true&bg_color=1a0b0f&title_color=ff4d6d&text_color=f5dce2&icon_color=ff4d6d&hide_border=true" height="150" alt="Estatísticas do GitHub">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wauukmont200&layout=compact&bg_color=1a0b0f&title_color=ff4d6d&text_color=f5dce2&hide_border=true" height="150" alt="Linguagens mais usadas">
 
 <br><br>
 
@@ -19,6 +19,6 @@
 
 ### 👤 Meu perfil
 
-[![Meu perfil](https://img.shields.io/badge/Meu%20perfil-GitHub-red?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
+[![Meu perfil](https://img.shields.io/badge/Meu%20perfil-GitHub-b91c3c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
 
 </div>
