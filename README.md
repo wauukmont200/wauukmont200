@@ -64,10 +64,6 @@
 
 ## fsociety
 
-<img src="https://giffiles.alphacoders.com/995/9950.gif"
-     width="900"
-     height="150"
-     alt="fsociety GIF">
 
 ## 👤 My Profile
 
