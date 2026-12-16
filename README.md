@@ -22,12 +22,12 @@
 
 <br><br>
 
-## 🔥 Meu GIF
+## fsociety
 
-<img src="https://giffiles.alphacoders.com/171/171314.gif"
+<img src="https://giffiles.alphacoders.com/995/9950.gif"
      width="900"
      height="220"
-     alt="GIF decorativo vermelho">
+     alt="GIF">
 
 <br><br>
 
