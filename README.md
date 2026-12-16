@@ -9,7 +9,7 @@
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-wauukmont200-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
-[![Profile](https://img.shields.io/badge/My%20Profile-GitHub-cb334b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
+
 
 <details>
   <summary>👨‍💻 More about me</summary>
