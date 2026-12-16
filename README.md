@@ -8,11 +8,6 @@
 
 <br>
 
-### Linguagens que estou aprendendo
-<img src="https://skillicons.dev/icons?i=html,python,cpp&perline=3" height="55" alt="HTML, Python e C++">
-
-### Estatísticas do GitHub
-
 <table>
   <tr>
     <td width="50%" align="center">
@@ -39,6 +34,9 @@
     </td>
   </tr>
 </table>
+### Linguagens que estou aprendendo
+<img src="https://skillicons.dev/icons?i=html,python,cpp&perline=3" height="55" alt="HTML, Python e C++">
+
 
 ### fsociety
 
