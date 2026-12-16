@@ -1,11 +1,11 @@
 <div align="center">
 
-# Hello World 👋
+# Hello Friend
 ### I'm wauukmont200 — a Programming Student
 
 <p>
-  🎓 I'm studying Information Systems.<br>
-  🌱 I'm currently learning HTML, Python, and C++.
+   I'm studying Information Systems.<br>
+   I'm currently learning HTML, Python, and C++.
 </p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-wauukmont200-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
