@@ -11,6 +11,13 @@
 
 <br><br>
 
+<img src="https://giffiles.alphacoders.com/171/171435.gif"
+     width="800"
+     height="220"
+     alt="GIF decorativo do perfil">
+
+<br><br>
+
 ### 🛠️ Tecnologias que estou aprendendo
 
 <img src="https://skillicons.dev/icons?i=html,cpp,python&perline=3" height="65" alt="HTML, C++ e Python">
