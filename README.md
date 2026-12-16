@@ -18,6 +18,6 @@
 
 
 ### 👤 My profile
-[![Visitar meu GitHub](https://img.shields.io/badge/Visitar%20meu%20GitHub-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
+[![Visit my GitHub](https://img.shields.io/badge/Visitar%20meu%20GitHub-9b1c31?style=for-the-badge&logo=github&logoColor=white)](https://github.com/wauukmont200)
 
 </div>
