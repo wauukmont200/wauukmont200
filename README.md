@@ -6,14 +6,14 @@
 
 <br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=wauukmont200&show_icons=true&bg_color=1a0b0f&title_color=ff4d6d&text_color=f5dce2&icon_color=ff4d6d&hide_border=true" height="150" alt="Estatísticas do GitHub">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wauukmont200&layout=compact&bg_color=1a0b0f&title_color=ff4d6d&text_color=f5dce2&hide_border=true" height="150" alt="Linguagens mais usadas">
+<img src="https://github-readme-stats.vercel.app/api?username=wauukmont200&show_icons=true&bg_color=1a0b0f&title_color=ff4d6d&text_color=f5dce2&icon_color=ff4d6d&hide_border=true&hide=contribs&card_width=450" height="210" alt="Estatísticas do GitHub">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wauukmont200&layout=compact&bg_color=1a0b0f&title_color=ff4d6d&text_color=f5dce2&hide_border=true&card_width=380" height="210" alt="Linguagens mais usadas">
 
 <br><br>
 
 ### 🛠️ Tecnologias que estou aprendendo
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github" alt="HTML, CSS, JavaScript, Python, Git e GitHub">
+<img src="https://skillicons.dev/icons?i=html,cpp,python&perline=3" height="65" alt="HTML, C++ e Python">
 
 <br><br>
 
